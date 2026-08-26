@@ -1,11 +1,12 @@
-name: baseline-env-test
+name: deploymentfalse-env-test
 on:
   push:
-    branches: [attacker-env-branch]
+    branches: [attacker-env-branch2]
 jobs:
   access-env:
     runs-on: ubuntu-latest
     environment:
       name: prod-test
+      deployment: false
     steps:
-      - run: echo "job ran, environment accessed"
+      - run: echo "job ran, environment accessed via deployment:false"
