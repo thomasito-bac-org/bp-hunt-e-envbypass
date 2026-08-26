@@ -1,0 +1,11 @@
+name: baseline-env-test
+on:
+  push:
+    branches: [attacker-env-branch]
+jobs:
+  access-env:
+    runs-on: ubuntu-latest
+    environment:
+      name: prod-test
+    steps:
+      - run: echo "job ran, environment accessed"
